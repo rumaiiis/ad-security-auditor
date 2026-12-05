@@ -53,4 +53,4 @@ class ADConnection:
             search_scope=SUBTREE,
             attributes=attributes,
         )
-        return conn.entries
+        return list(conn.entries)

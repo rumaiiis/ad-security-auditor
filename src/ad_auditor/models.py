@@ -38,7 +38,7 @@ class ADObject:
 
     @property
     def sam_account_name(self) -> str:
-        return self.attributes.get("sAMAccountName", self.name)
+        return str(self.attributes.get("sAMAccountName", self.name))
 
 
 @dataclass

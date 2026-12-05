@@ -51,7 +51,7 @@ def check_dangerous_acls(acl_entries: List[ACLEntry]) -> List[Finding]:
     if not dangerous:
         return findings
 
-    by_severity = {}
+    by_severity: dict[Severity, list] = {}
     for entry in dangerous:
         sev = DANGEROUS_RIGHTS.get(entry.right, Severity.MEDIUM)
         by_severity.setdefault(sev, []).append(entry)
@@ -61,7 +61,7 @@ def check_dangerous_acls(acl_entries: List[ACLEntry]) -> List[Finding]:
         if not entries:
             continue
 
-        rights_summary = {}
+        rights_summary: dict[str, list] = {}
         for e in entries:
             rights_summary.setdefault(e.right, []).append(
                 f"{e.principal} -> {e.target_name}"

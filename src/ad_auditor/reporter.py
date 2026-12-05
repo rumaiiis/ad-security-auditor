@@ -239,7 +239,7 @@ def _render_severity_pie(result: AuditResult) -> str:
 
     svg = ['<svg width="380" height="220" viewBox="0 0 380 220">']
     cx, cy, r = 110, 110, 80
-    start = 0
+    start: float = 0
 
     for sev, label in items:
         count = counts.get(sev, 0)
