@@ -1,0 +1,29 @@
+site_name: AD Security Auditor
+site_url: https://rumaiiis.github.io/ad-security-auditor/
+repo_url: https://github.com/rumaiiis/ad-security-auditor
+repo_name: rumaiiis/ad-security-auditor
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: green
+    accent: green
+  features:
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Architecture: architecture.md
+  - CLI Reference: cli-reference.md
+  - Configuration: configuration.md
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - admonition
+  - toc:
+      permalink: true
