@@ -37,6 +37,12 @@ dev = [
     "mypy>=1.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/rumaiiis/ad-security-auditor"
+Repository = "https://github.com/rumaiiis/ad-security-auditor"
+Documentation = "https://rumaiiis.github.io/ad-security-auditor"
+Issues = "https://github.com/rumaiiis/ad-security-auditor/issues"
+
 [project.scripts]
 ad-auditor = "ad_auditor.cli:main"
 
