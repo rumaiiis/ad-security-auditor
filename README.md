@@ -149,9 +149,9 @@ make lint
 
 ## Related projects
 
-- [attack-simulation-framework](https://github.com/rumaiiis/attack-simulation-framework) -- Purple team adversary simulation
 - [attack-path-mapper](https://github.com/rumaiiis/attack-path-mapper) -- Identity attack path analysis
-- [detection-as-code](https://github.com/rumaiiis/detection-as-code) -- CI/CD pipeline for Sigma rules
+- [entra-posture-audit](https://github.com/rumaiiis/entra-posture-audit) -- Entra ID security audit
+- [attack-simulation-framework](https://github.com/rumaiiis/attack-simulation-framework) -- Purple team technique execution
 
 ## Author
 
