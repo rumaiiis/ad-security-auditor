@@ -8,6 +8,10 @@
 
 Python-based Active Directory security auditor. Connects via LDAP(S), runs 50+ security checks across 10 categories, and generates scored HTML reports with CIS Benchmark and MITRE ATT&CK mapping.
 
+<p align="center">
+  <img src="assets/demo.svg" alt="Demo" width="800" />
+</p>
+
 ## Why this exists
 
 Active Directory is the backbone of enterprise identity infrastructure, and misconfigurations are one of the most common paths to domain compromise. This tool automates the security checks that AD administrators and pentesters perform manually -- Kerberoastable accounts, unconstrained delegation, dangerous ACLs, AD CS template abuse, and more -- and produces an actionable report with remediation guidance.
