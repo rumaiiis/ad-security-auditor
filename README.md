@@ -3,6 +3,7 @@
 [![CI](https://github.com/rumaiiis/ad-security-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/rumaiiis/ad-security-auditor/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+[![Docker](https://img.shields.io/badge/docker-ready-blue?style=flat-square)](https://hub.docker.com/r/rumaiiis/ad-security-auditor)
 
 Python-based Active Directory security auditor. Connects via LDAP(S), runs 50+ security checks across 10 categories, and generates scored HTML reports with CIS Benchmark and MITRE ATT&CK mapping.
 
