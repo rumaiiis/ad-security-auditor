@@ -1,7 +1,6 @@
 """Tests for the main audit orchestrator."""
 
 from ad_auditor.auditor import run_demo_audit
-from ad_auditor.models import Severity
 from ad_auditor.reporter import generate_html_report
 from ad_auditor.scoring import calculate_domain_risk_score, risk_grade
 

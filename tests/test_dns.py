@@ -1,6 +1,6 @@
 """Tests for DNS security checks."""
 
-from ad_auditor.checks.dns import DNSZone, check_zone_transfers, check_dynamic_updates, run_all
+from ad_auditor.checks.dns import DNSZone, check_dynamic_updates, check_zone_transfers, run_all
 from ad_auditor.models import Severity
 
 

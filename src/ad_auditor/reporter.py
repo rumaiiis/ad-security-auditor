@@ -8,7 +8,6 @@ from datetime import datetime
 from ad_auditor.models import AuditResult, CheckCategory, Severity
 from ad_auditor.scoring import calculate_domain_risk_score, risk_grade
 
-
 SEVERITY_COLORS = {
     Severity.CRITICAL: "#dc2626",
     Severity.HIGH: "#ea580c",
@@ -225,7 +224,10 @@ def _render_severity_pie(result: AuditResult) -> str:
     }
     total = sum(counts.values())
     if total == 0:
-        return '<svg width="300" height="200"><text x="150" y="100" text-anchor="middle" fill="#94a3b8">No findings</text></svg>'
+        return (
+            '<svg width="300" height="200"><text x="150" y="100" '
+            'text-anchor="middle" fill="#94a3b8">No findings</text></svg>'
+        )
 
     items = [
         (Severity.CRITICAL, "Critical"),
@@ -278,7 +280,10 @@ def _render_severity_pie(result: AuditResult) -> str:
 
 def _render_category_bar(by_cat: dict) -> str:
     if not by_cat:
-        return '<svg width="400" height="200"><text x="200" y="100" text-anchor="middle" fill="#94a3b8">No findings</text></svg>'
+        return (
+            '<svg width="400" height="200"><text x="200" y="100" '
+            'text-anchor="middle" fill="#94a3b8">No findings</text></svg>'
+        )
 
     colors = ["#dc2626", "#ea580c", "#d97706", "#2563eb", "#22c55e",
               "#7c3aed", "#ec4899", "#06b6d4", "#84cc16", "#f59e0b"]
@@ -298,9 +303,19 @@ def _render_category_bar(by_cat: dict) -> str:
         color = colors[i % len(colors)]
         label = CATEGORY_LABELS.get(cat, cat.value)[:8]
 
-        svg.append(f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="4" fill="{color}" opacity="0.8"/>')
-        svg.append(f'<text x="{x + bw // 2}" y="{y - 5}" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">{count}</text>')
-        svg.append(f'<text x="{x + bw // 2}" y="185" text-anchor="middle" fill="#94a3b8" font-size="9" transform="rotate(-35,{x + bw // 2},185)">{label}</text>')
+        svg.append(
+            f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}"'
+            f' rx="4" fill="{color}" opacity="0.8"/>'
+        )
+        cx = x + bw // 2
+        svg.append(
+            f'<text x="{cx}" y="{y - 5}" text-anchor="middle" '
+            f'fill="#e2e8f0" font-size="11" font-weight="600">{count}</text>'
+        )
+        svg.append(
+            f'<text x="{cx}" y="185" text-anchor="middle" fill="#94a3b8" '
+            f'font-size="9" transform="rotate(-35,{cx},185)">{label}</text>'
+        )
         x += bw + gap
 
     svg.append("</svg>")

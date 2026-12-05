@@ -13,7 +13,6 @@ from ad_auditor.models import Severity
 from ad_auditor.reporter import generate_html_report
 from ad_auditor.scoring import calculate_domain_risk_score, risk_grade
 
-
 SEVERITY_CLI = {
     Severity.CRITICAL: "red",
     Severity.HIGH: "yellow",

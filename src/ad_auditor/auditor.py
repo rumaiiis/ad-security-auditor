@@ -5,16 +5,16 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from typing import List, Optional
 
-from ad_auditor.checks import kerberos as kerb_checks
+from ad_auditor.checks import acl as acl_checks
+from ad_auditor.checks import certificates as cert_checks
 from ad_auditor.checks import delegation as deleg_checks
+from ad_auditor.checks import dns as dns_checks
+from ad_auditor.checks import gpo as gpo_checks
+from ad_auditor.checks import kerberos as kerb_checks
 from ad_auditor.checks import passwords as pw_checks
 from ad_auditor.checks import privileges as priv_checks
 from ad_auditor.checks import stale as stale_checks
-from ad_auditor.checks import acl as acl_checks
 from ad_auditor.checks import trusts as trust_checks
-from ad_auditor.checks import gpo as gpo_checks
-from ad_auditor.checks import certificates as cert_checks
-from ad_auditor.checks import dns as dns_checks
 from ad_auditor.checks.acl import ACLEntry
 from ad_auditor.checks.dns import DNSZone
 from ad_auditor.demo import (

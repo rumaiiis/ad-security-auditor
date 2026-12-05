@@ -1,9 +1,9 @@
 """Tests for stale object checks."""
 
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 
 from ad_auditor.checks.stale import check_inactive_users, check_stale_computers, run_all
-from ad_auditor.models import ADComputer, ADUser, ADGroup, Severity
+from ad_auditor.models import ADComputer, ADUser
 
 
 def _make_user(name, **kwargs):

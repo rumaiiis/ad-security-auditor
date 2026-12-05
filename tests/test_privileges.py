@@ -2,8 +2,8 @@
 
 from ad_auditor.checks.privileges import (
     check_admin_group_size,
-    check_shadow_admins,
     check_guest_account,
+    check_shadow_admins,
     run_all,
 )
 from ad_auditor.models import ADGroup, ADUser, Severity

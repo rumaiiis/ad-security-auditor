@@ -1,7 +1,12 @@
 """Tests for Kerberos security checks."""
 
-from ad_auditor.checks.kerberos import check_kerberoastable, check_asrep_roastable, check_weak_encryption, run_all
-from ad_auditor.models import ADUser, CheckCategory, Severity
+from ad_auditor.checks.kerberos import (
+    check_asrep_roastable,
+    check_kerberoastable,
+    check_weak_encryption,
+    run_all,
+)
+from ad_auditor.models import ADUser, Severity
 
 
 def _make_user(name, **kwargs):

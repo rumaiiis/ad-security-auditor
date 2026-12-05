@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from typing import Optional
 
 try:
-    from ldap3 import Server, Connection, ALL, NTLM, SUBTREE
+    from ldap3 import ALL, NTLM, SUBTREE, Connection, Server
     HAS_LDAP3 = True
 except ImportError:
     HAS_LDAP3 = False

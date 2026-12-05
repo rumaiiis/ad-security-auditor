@@ -2,11 +2,11 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone
 from typing import List
 
 from ad_auditor.frameworks import get_mitre_mapping
-from ad_auditor.models import ADComputer, ADUser, ADGroup, CheckCategory, Finding, Severity
+from ad_auditor.models import ADComputer, ADGroup, ADUser, CheckCategory, Finding, Severity
 
 
 def check_inactive_users(users: List[ADUser], threshold_days: int = 90) -> List[Finding]:

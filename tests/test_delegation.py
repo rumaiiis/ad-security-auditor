@@ -1,9 +1,9 @@
 """Tests for delegation security checks."""
 
 from ad_auditor.checks.delegation import (
-    check_unconstrained_delegation,
     check_constrained_delegation,
     check_rbcd,
+    check_unconstrained_delegation,
     run_all,
 )
 from ad_auditor.models import ADComputer, Severity

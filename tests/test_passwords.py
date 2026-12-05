@@ -1,6 +1,6 @@
 """Tests for password policy checks."""
 
-from ad_auditor.checks.passwords import check_password_policy, check_password_never_expires, run_all
+from ad_auditor.checks.passwords import check_password_never_expires, check_password_policy, run_all
 from ad_auditor.models import ADUser, Severity
 
 
